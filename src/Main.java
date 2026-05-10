@@ -4,7 +4,7 @@ public class Main {
     Centimeters c = new Centimeters(100.0);
     Inches i = new Inches(12.6);
 
-        System.out.println("1.0 m");
+        System.out.println("\n1.0 m");
         System.out.println("В метрах: " + m.toMeters());
         System.out.println("В сантиметрах: " + m.toCentimeters());
         System.out.println("В дюймах: " + m.toInches());
